@@ -1,0 +1,49 @@
+.header {
+  align-items: center;
+  background: #fff8;
+  border-bottom: 1px solid var(--border);
+  display: flex;
+  height: 70px;
+  justify-content: space-between;
+  padding: 6px 440px;
+  position: sticky;
+  z-index: 10;
+}
+.header-initial {
+  align-items: center;
+  display: flex;
+  font-weight: 700;
+  gap: 8px;
+}
+.logo {
+  align-items: center;
+  background: linear-gradient(135deg, #1e90ff, #00bfff);
+  border-radius: 8px;
+  color: var(--bg);
+  display: inline-flex;
+  justify-content: center;
+  padding: 4px;
+}
+
+.header-actions {
+  align-items: center;
+  display: flex;
+  gap: 12px;
+}
+.muted {
+  color: var(--muted);
+}
+
+.btn-logout {
+  background: transparent;
+  border-radius: 10px;
+  border: 1px solid var(--border);
+  cursor: pointer;
+  padding: 10px 14px;
+}
+
+.welcome {
+  margin-bottom: 28px;
+  margin-top: 8px;
+  text-align: center;
+}
