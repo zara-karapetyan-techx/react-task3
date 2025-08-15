@@ -1,0 +1,37 @@
+.cards {
+  display: grid;
+  gap: 16px;
+  grid-template-columns: repeat(auto-fit, minmax(260px, 1fr));
+  margin-bottom: 24px;
+}
+
+.container {
+  margin: 30px auto;
+  max-width: 1100px;
+  padding: 32px 16px 64px;
+}
+
+.activity-title {
+  margin-bottom: 30px;
+  margin-left: 90px;
+}
+
+.activity {
+  background-color: var(--card);
+  border-radius: 20px;
+  border: 1px solid var(--border);
+  height: 370px;
+}
+
+.activity-icon {
+  align-items: center;
+  background: linear-gradient(135deg, #8e2de2, #ff6a95);
+  border-radius: 8px;
+  color: var(--bg);
+  padding: 7px;
+}
+
+.recent-activity {
+  color: var(--muted);
+  margin-left: 90px;
+}

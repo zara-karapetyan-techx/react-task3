@@ -1,0 +1,46 @@
+.time {
+  color: var(--muted);
+  font-size: 14px;
+}
+
+.activity-list {
+  display: grid;
+  gap: 33px;
+  height: 200px;
+  place-items: center;
+  width: 1060px;
+}
+
+.activity-item {
+  align-items: center;
+  border-radius: 20px;
+  border: 1px solid var(--border);
+  display: grid;
+  gap: 15px;
+  grid-template-columns: 12px 1fr auto;
+  height: 90px;
+  padding: 20px 30px;
+  width: 900px;
+}
+
+.activity-item .dot {
+  border-radius: 9px;
+  height: 10px;
+  width: 10px;
+}
+
+.activity-item.success {
+  background: var(--success);
+  border-left: 4px solid var(--success-line);
+}
+.activity-item.success .dot {
+  background: var(--success-line);
+}
+.activity-item.info {
+  background: var(--info);
+  border-left: 4px solid var(--info-line);
+}
+
+.activity-item.info .dot {
+  background: var(--info-line);
+}

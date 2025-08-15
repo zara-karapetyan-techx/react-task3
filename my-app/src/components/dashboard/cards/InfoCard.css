@@ -1,0 +1,42 @@
+.card-head {
+  align-items: center;
+  display: flex;
+  justify-content: space-between;
+  margin-bottom: 17px;
+}
+.card-lines {
+  display: grid;
+  gap: 10px;
+  list-style: none;
+  margin: 0;
+  padding: 0;
+}
+.card-lines .k {
+  font-weight: 700;
+}
+.card-lines .v {
+  color: var(--muted);
+  font-size: 14px;
+  padding-top: 20px;
+}
+
+.icons {
+  align-items: center;
+  border-radius: 8px;
+  color: var(--bg);
+  display: inline-flex;
+  justify-content: center;
+  padding: 8px;
+}
+
+.profile-icon {
+  background: linear-gradient(135deg, #1e90ff, #00bfff);
+}
+
+.email-icon {
+  background: linear-gradient(135deg, #ff9800, #ff5722);
+}
+
+.calendar-icon {
+  background: linear-gradient(135deg, #4caf50, #2e7d32);
+}
